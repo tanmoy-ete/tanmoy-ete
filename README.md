@@ -34,7 +34,8 @@ An Electronics & Telecommunication Engineering Student interested in Software En
 ---
 
 ## 🚀 Featured Projects
-
+- **NeuroVox**: A silent speech interface for subvocal voice generation
+- **Movie Mania**: A movie recommendation website
 - **TeleMind**: Mental health checking and telemedicine service web application
 - **JerseyMania**: Jersey shopping website with full functionality
 - **Demo Portfolios**: Frontend based fully responsive portfolios 
