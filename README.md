@@ -1,22 +1,21 @@
 # Tanmoy Debnath
 
-**Mern-Stack Web Developer|| Machine Learning Enthusiast**  
-Specializing in React, Node.js, Databases and Machine Learning
+**Mern-Stack Web Developer|| Data Science and Artificial Intelligence Enthusiast**  
 
 ---
 
 ## 👨‍💻 About Me
 
-An Electronics & Telecommunication Engineering Student interested in Software Engineering & Machine Learning Engineering. 
+An Electronics & Telecommunication Engineering Student interested in Software Engineering & AI. 
 ---
 
 ## 💼 Technical Skills
 
 - **Languages:** JavaScript, HTML5, CSS3, Python, C, C++
-- **Frameworks/Libraries:** React.js, Node.js, Express.js
+- **Frameworks/Libraries:** React.js, Node.js, Django
 - **UI/UX:** Figma
 - **Databases:** MongoDB, MySQL, SQLite
-- **Machine Learning**
+- **Maching Learning, Deep Learning, NLP, LLM**
 
 ---
 
