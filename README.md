@@ -1,6 +1,6 @@
 # Tanmoy Debnath
 
-**Mern-Stack Web Developer|| Data Science and Artificial Intelligence Enthusiast**  
+**Data Science and Artificial Intelligence Enthusiast**  
 
 ---
 
@@ -15,7 +15,7 @@ An Electronics & Telecommunication Engineering Student interested in Software En
 - **Frameworks/Libraries:** React.js, Node.js, Django
 - **UI/UX:** Figma
 - **Databases:** MongoDB, MySQL, SQLite
-- **Maching Learning, Deep Learning, NLP, LLM**
+- **Maching Learning, Deep Learning, NLP, LLM, GenAI**
 
 ---
 
@@ -35,9 +35,9 @@ An Electronics & Telecommunication Engineering Student interested in Software En
 
 ## 🚀 Featured Projects
 - **NeuroVox**: A silent speech interface for subvocal voice generation
+- **Amanda**: A real-time offline AI assistant for the blind people
 - **Movie Mania**: A movie recommendation website
 - **TeleMind**: Mental health checking and telemedicine service web application
-- **JerseyMania**: Jersey shopping website with full functionality
 - **Demo Portfolios**: Frontend based fully responsive portfolios 
 
 ---
